@@ -1,0 +1,27 @@
+# Batasi virtual environment dan config
+venv/
+.vscode/
+logs/
+results/
+
+# Batasi file data dan model besar
+*.csv
+*.txt
+*.zip
+*.bin
+*.h5
+*.model
+*.png
+
+# Batasi folder data yang berisi ribuan gambar/file
+chest_xray/
+archive (6)/
+dataset/
+data/
+indonlu/
+ml-100k/
+Traffic/
+WEBO5/
+RCdata/
+BMLP_THORIQ_WAJO/
+sentiment labelled sentences/
